@@ -74,9 +74,9 @@ Everything profiled for DEGIRO is published on APIs.io rather than in this repos
 
 ### APIs (11)
 
-- [DEGIRO Product Search API](https://apis.io/apis/degiro/degiro-product-search-api/) — Endpoint suite for discovering tradable financial instruments on the DEGIRO platform. Supports full-text search across stocks, ETFs, bonds, options,…
+- [DEGIRO Product Search API](https://apis.io/apis/degiro/degiro-product-search-api-2/) — Endpoint suite for discovering tradable financial instruments on the DEGIRO platform. Supports full-text search across stocks, ETFs, bonds, options,…
 - [DEGIRO Quotecast API](https://apis.io/apis/degiro/degiro-quotecast-api/) — Real-time market data streaming service providing live ticker subscriptions for price, volume, bid/ask, and OHLC metrics across tradable instruments.…
-- [DEGIRO Reporting API](https://apis.io/apis/degiro/degiro-reporting-api/) — Account reporting endpoint providing downloadable financial statements and transaction records in multiple formats including CSV, HTML, PDF, and XLS.…
+- [DEGIRO Reporting API](https://apis.io/apis/degiro/degiro-reporting-api-2/) — Account reporting endpoint providing downloadable financial statements and transaction records in multiple formats including CSV, HTML, PDF, and XLS.…
 - [DEGIRO News and Company Intelligence API](https://apis.io/apis/degiro/degiro-news-and-company-intelligence-api/) — Company intelligence endpoints providing news feeds, company profiles, financial ratios, income statements, balance sheets, analyst estimates, and corporate…
 - [DEGIRO Config API](https://apis.io/apis/degiro/degiro-config-api/) — The config API from DEGIRO — 1 operation(s) for config.
 - [DEGIRO Login API](https://apis.io/apis/degiro/degiro-login-api/) — The login API from DEGIRO — 1 operation(s) for login.
@@ -94,17 +94,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Degiro Agentic Access](https://apis.io/agentic-access/degiro/degiro-agentic-access/)
+- [DEGIRO Agentic Access](https://apis.io/agentic-access/degiro/degiro-agentic-access/)
 
-#### JSON Schema (5)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
+- [CheckOrderResponse](https://apis.io/schemas/degiro/degiro-check-order-response/)
+- [ClientResponse](https://apis.io/schemas/degiro/degiro-client-response/)
+- [ConfigResponse](https://apis.io/schemas/degiro/degiro-config-response/)
 - [DEGIRO Login](https://apis.io/schemas/degiro/degiro-login/)
+- [LoginRequest](https://apis.io/schemas/degiro/degiro-login-request/)
+- [LoginResponse](https://apis.io/schemas/degiro/degiro-login-response/)
 - [DEGIRO Order](https://apis.io/schemas/degiro/degiro-order/)
+- [OrderRequest](https://apis.io/schemas/degiro/degiro-order-request/)
+- [OrderResponse](https://apis.io/schemas/degiro/degiro-order-response/)
 - [DEGIRO Portfolio Position](https://apis.io/schemas/degiro/degiro-portfolio/)
 - [DEGIRO Product](https://apis.io/schemas/degiro/degiro-product/)
 - [DEGIRO Session](https://apis.io/schemas/degiro/degiro-session/)
+- [UpdateResponse](https://apis.io/schemas/degiro/degiro-update-response/)
 
 #### JSON-LD (1)
 
@@ -122,10 +130,10 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Degiro Login Example](https://apis.io/examples/degiro/degiro-login-example/)
-- [Degiro Place Order Example](https://apis.io/examples/degiro/degiro-place-order-example/)
-- [Degiro Portfolio Example](https://apis.io/examples/degiro/degiro-portfolio-example/)
-- [Degiro Product Search Example](https://apis.io/examples/degiro/degiro-product-search-example/)
+- [DEGIRO Login Example](https://apis.io/examples/degiro/degiro-login-example/)
+- [DEGIRO Place Order Example](https://apis.io/examples/degiro/degiro-place-order-example/)
+- [DEGIRO Portfolio Example](https://apis.io/examples/degiro/degiro-portfolio-example/)
+- [DEGIRO Product Search Example](https://apis.io/examples/degiro/degiro-product-search-example/)
 
 #### Collections (7)
 
@@ -139,18 +147,20 @@ Postman and Open Collection request collections.
 - [Unofficial Degiro config settings API](https://apis.io/collections/degiro/open-degiro-settings-api/)
 - [Unofficial Degiro config trading API](https://apis.io/collections/degiro/open-degiro-trading-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [DEGIRO — jsonschema rules](https://apis.io/rules/degiro/degiro-jsonschema-spectral-rules/)
+- [DEGIRO API Rules](https://apis.io/rules/degiro/degiro-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Degiro Authentication](https://apis.io/security/degiro/degiro-authentication/)
-- [Degiro Domain Security](https://apis.io/security/degiro/degiro-domain-security/)
+- [DEGIRO Authentication](https://apis.io/security/degiro/degiro-authentication/)
+- [DEGIRO Domain Security](https://apis.io/security/degiro/degiro-domain-security/)
+- [DEGIRO Vulnerability Disclosure](https://apis.io/security/degiro/degiro-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -176,25 +186,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.degiro.eu)
 - [Support](https://www.degiro.eu/contact)
-- [Blog](https://www.degiro.eu/investor-updates)
-- [Terms of service](https://www.degiro.eu/terms-conditions)
-- [Privacy policy](https://www.degiro.eu/privacy-policy)
+- [Security](https://www.flatexdegiro.com/security)
 - [GitHub](https://github.com/degiro)
 
 ## API Evangelist rating
 
-**Kin Score 26.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 44.0 |
+| Contract quality | 47.9 |
 | Contract governance | 9.8 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 11.8 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 19.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,8 +225,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.3** — Securities & Market Data
+**Regulatory alignment 15.7** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/degiro/](https://apis.io/providers/degiro/).
 
